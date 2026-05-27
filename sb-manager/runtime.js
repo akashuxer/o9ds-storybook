@@ -7638,11 +7638,17 @@ var Kg = x(Xo)(({ theme: e }) => ({
     borderColor: e.color.secondary
   }
 })), Wc = ma(({ theme: e }) => {
-  let { title: t = "Storybook", url: o = "./", image: i, target: n } = e.brand, r = n || (o === "./" ? "" : "_blank");
+  let { title: t = "arvo.design system", url: o = "./", image: i = "./assets/o9-arvo-logo.png", target: n } = e.brand, r = n || (o === "./" ? "" : "_blank");
   if (i === null)
     return t === null ? null : o ? /* @__PURE__ */ s.createElement(zc, { href: o, target: r, dangerouslySetInnerHTML: { __html: t } }) : /* @__PURE__ */ s.
     createElement("div", { dangerouslySetInnerHTML: { __html: t } });
-  let l = i ? /* @__PURE__ */ s.createElement($g, { src: i, alt: t }) : /* @__PURE__ */ s.createElement(Kg, { alt: t });
+  let l = i ? /* @__PURE__ */ s.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ s.createElement(
+  $g,
+  { src: i, alt: t }
+), /* @__PURE__ */ s.createElement("span", { style: { opacity: 0.6, fontWeight: 700 } }, "|"), /* @__PURE__ */ s.createElement(
+  "img",
+  { src: "./assets/storybook-s-logo.png", alt: "Storybook S", style: { display: "block", width: 18, height: 18, objectFit: "contain" } }
+)) : /* @__PURE__ */ s.createElement(Kg, { alt: t });
   return o ? /* @__PURE__ */ s.createElement(zc, { title: t, href: o, target: r }, l) : /* @__PURE__ */ s.createElement("div", null, l);
 });
 
